@@ -1,0 +1,16 @@
+.orb-container {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.orb-container canvas {
+  width: 100% !important;
+  height: 100% !important;
+  pointer-events: none;
+  filter: drop-shadow(0 40px 120px rgba(12, 31, 82, 0.65));
+}
+
